@@ -1,3 +1,4 @@
+//changes made on github
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 let mode = 'session';
